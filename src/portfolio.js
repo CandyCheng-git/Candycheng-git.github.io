@@ -568,6 +568,21 @@ const selectedWorkSection = {
       github: "https://github.com/CandyCheng-git/AI-ML-Car_Price_Prediction-Assessment-2025-01",
       demo: null,
       image: null
+    },
+    {
+      title: "Software Engineering Fundamentals Lab",
+      description:
+        "Explored software engineering fundamentals through runnable Python, SQL, and JavaScript examples, covering numeric precision, database joins and N+1 queries, async/await, browser storage, and frontend performance. Documented expected behaviour, observed results, and remaining questions with browser demos and recorded evidence.",
+      companyName: null,
+      categories: ["Backend & API", "SQL & Data", "Web"],
+      featured: false,
+      tags: ["Python", "SQL", "JavaScript", "Django", "SQLite", "Browser Performance"],
+      badge: "engineering lab",
+      proof: "runnable examples, browser demos, recorded observations",
+      featuredMetric: "Fundamentals tested with evidence",
+      github: "https://github.com/CandyCheng-git/software-engineering-fundamentals-lab",
+      demo: null,
+      image: null
     }
   ]
 };
