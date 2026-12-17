@@ -297,29 +297,40 @@ const bigProjects = {
 const projectCurationSection = {
   title: "Selected Projects",
   subtitle:
-    "Backend, API, SQL, CI, and data proof.",
+    "Public projects in backend APIs, full-stack delivery, SQL, and data engineering.",
   display: true,
   highlights: [
-    "Each project shows a clear skill.",
-    "Versions shown only when proven."
+    "Source code, documentation, and verification assets on GitHub.",
+    "Local demos and planned work are described in each repository."
   ],
   projects: [
+    {
+      title: "Multi-Tenant Event API",
+      subtitle: "Backend API | Tenant Isolation + Testing",
+      description:
+        "Built an independent event-booking API with organisation isolation, capacity checks, duplicate-booking handling, and Melbourne daylight-saving-aware time conversion.",
+      tags: ["C#", ".NET 10", "ASP.NET Core", "EF Core", "PostgreSQL", "Docker Compose", "xUnit", "GitHub Actions"],
+      badge: "independent backend project",
+      proof: "tenant query filters, HTTP contracts, booking rules, regression tests",
+      featuredMetric: "Tenant isolation + booking rules",
+      github: "https://github.com/CandyCheng-git/multi-tenant-event-api"
+    },
     {
       title: "SearchOps Job Platform",
       subtitle: "Job Platform | Full-Stack + CI",
       description:
-        "Job API, PostgreSQL, CI, and tests.",
+        "Built a local full-stack job platform with search APIs, SEO-ready job pages, conversion analytics, A/B testing, request logs, metrics, and Playwright E2E coverage.",
       tags: ["TypeScript 5.x", "Node.js 20 CI", "Express 4", "Next.js 16", "React 18", "PostgreSQL 15", "Docker", "GitHub Actions", "Vitest", "Supertest", "Playwright"],
       badge: "full-stack platform",
-      proof: "API, data model, CI, tests",
-      featuredMetric: "Backend + data + CI",
+      proof: "search API, SEO, analytics, observability, CI workflow, E2E tests",
+      featuredMetric: "Search + SEO + E2E",
       github: "https://github.com/CandyCheng-git/Searchops-Job-Platform"
     },
     {
       title: "Global360 TODO List",
       subtitle: "Angular + .NET Assessment",
       description:
-        "Angular + .NET TODO app with tests.",
+        "Built an Angular/.NET TODO app with add/delete flows, validation, loading/error states, in-memory storage, Docker Compose, and frontend/backend tests.",
       tags: ["Angular 21", ".NET 9 Web API", "C#", "Docker", "Swagger", "xUnit", "Vitest", "Testing"],
       badge: "full-stack",
       proof: "frontend, backend, API, tests",
@@ -330,10 +341,10 @@ const projectCurationSection = {
       title: "C# API Contract Demo",
       subtitle: "Backend API Design | ASP.NET Core",
       description:
-        "Clean ASP.NET API contracts.",
+        "Built a support-ticket API with documented contracts, rule-based and simulated quality validation, structured errors, and a Postman collection.",
       tags: ["C#", "ASP.NET Core", "Swagger", "Validation", "Postman"],
       badge: "backend",
-      proof: "API contracts and validation",
+      proof: "request/response contracts, validation, integration guide, Postman assets",
       featuredMetric: "Clean API contracts",
       github: "https://github.com/CandyCheng-git/Csharp-API-Contract-Demo"
     },
@@ -341,34 +352,23 @@ const projectCurationSection = {
       title: "SQL Report Optimizer Demo",
       subtitle: "Database Performance | SQL Server",
       description:
-        "SQL tuning and reporting demo.",
-      tags: ["T-SQL", "Indexing", "Reporting", "Performance", "SQL Server"],
+        "Compared raw-table reporting, index tuning, and summary-table retrieval with incremental refresh, documenting SQL Server timing and logical reads.",
+      tags: ["T-SQL", "SQL Server", "Indexing", "Summary Tables", "Stored Procedures", "Incremental Refresh"],
       badge: "sql performance",
-      proof: "query tuning and reporting",
-      featuredMetric: "Slow reports to fast reports",
+      proof: "baseline measurements, query/index tuning, summary-table design, refresh procedure",
+      featuredMetric: "Reporting design + benchmark evidence",
       github: "https://github.com/CandyCheng-git/MSSQL-Report-Optimizer-Demo"
     },
     {
-      title: "C# Promotion Engine",
-      subtitle: "Business Rules Engine | Pricing Logic",
+      title: "End-to-End Sales Analytics Pipeline",
+      subtitle: "Data Engineering | Python + DuckDB + dbt",
       description:
-        "Tested pricing rules engine.",
-      tags: ["C#", "OOP", "Business Logic", "Pricing", "Rules Engine"],
-      badge: "business rules",
-      proof: "pricing rules and clean code",
-      featuredMetric: "Rules made testable",
-      github: "https://github.com/CandyCheng-git/Csharp-Promotion-Engine"
-    },
-    {
-      title: "Car Price Prediction",
-      subtitle: "Applied Machine Learning | Regression",
-      description:
-        "Regression ML price model.",
-      tags: ["Python", "Pandas", "Scikit-learn", "Regression", "Jupyter"],
-      badge: "applied ml",
-      proof: "EDA, modelling, evaluation",
-      featuredMetric: "Applied ML with business context",
-      github: "https://github.com/CandyCheng-git/AI-ML-Car_Price_Prediction-Assessment-2025-01"
+        "Implemented Olist source profiling, audited Bronze ingestion, and 11 dbt Silver models. Full-data validation runs locally; CI uses synthetic fixtures. Olist Gold marts and Power BI remain planned.",
+      tags: ["Python 3.12", "SQL", "DuckDB", "dbt Core", "Docker Compose", "pytest", "GitHub Actions"],
+      badge: "data engineering · M0–M3",
+      proof: "9-source ingestion, audit reconciliation, 11 Silver models, fixture-based CI",
+      featuredMetric: "9 sources · 11 Silver models",
+      github: "https://github.com/CandyCheng-git/end-to-end-sales-analytics-pipeline"
     }
   ]
 };
@@ -450,17 +450,17 @@ const selectedWorkSection = {
       image: require("./assets/images/kerryLogo.png")
     },
     {
-      title: "Mini Hub Backend Challenge",
+      title: "Multi-Tenant Event API",
       description:
-        "Extended a multi-tenant backend with registration APIs, capacity checks, Melbourne time handling, and isolation-focused regression tests.",
+        "Built an independent event-booking API with organisation isolation, capacity checks, duplicate-booking handling, and Melbourne daylight-saving-aware time conversion.",
       companyName: null,
       categories: ["Backend & API", "SQL & Data"],
       featured: true,
-      tags: [".NET 10", "Azure Functions", "EF Core", "PostgreSQL", "xUnit", "Multi-tenancy"],
-      badge: "technical assessment",
-      proof: "API endpoint, tenant isolation, capacity handling, regression tests",
-      featuredMetric: "Backend fixes + regression tests",
-      github: "https://github.com/CandyCheng-git/hub-challenge/tree/challenge/MCH-2609-01",
+      tags: ["C#", ".NET 10", "ASP.NET Core", "EF Core", "PostgreSQL", "Docker Compose", "xUnit", "GitHub Actions"],
+      badge: "independent backend project",
+      proof: "tenant query filters, HTTP contracts, booking rules, regression tests",
+      featuredMetric: "Tenant isolation + booking rules",
+      github: "https://github.com/CandyCheng-git/multi-tenant-event-api",
       demo: null,
       image: null
     },
@@ -482,22 +482,52 @@ const selectedWorkSection = {
     {
       title: "SearchOps Job Platform",
       description:
-        "Job API, PostgreSQL, CI, and tests.",
+        "Built a local full-stack job platform with search APIs, SEO-ready job pages, conversion analytics, A/B testing, request logs, metrics, and Playwright E2E coverage.",
       companyName: null,
       categories: ["Full-Stack", "Backend & API", "SQL & Data", "Web"],
-      featured: false,
+      featured: true,
       tags: ["TypeScript 5.x", "Node.js 20 CI", "Express 4", "Next.js 16", "React 18", "PostgreSQL 15", "Docker", "GitHub Actions", "Vitest", "Supertest", "Playwright"],
       badge: "full-stack platform",
-      proof: "API, data model, CI, tests",
-      featuredMetric: "Backend + data + CI",
+      proof: "search API, SEO, analytics, observability, CI workflow, E2E tests",
+      featuredMetric: "Search + SEO + E2E",
       github: "https://github.com/CandyCheng-git/Searchops-Job-Platform",
+      demo: null,
+      image: null
+    },
+    {
+      title: "End-to-End Sales Analytics Pipeline",
+      description:
+        "Implemented Olist source profiling, audited Bronze ingestion, and 11 dbt Silver models. Full-data validation runs locally; CI uses synthetic fixtures. Olist Gold marts and Power BI remain planned.",
+      companyName: null,
+      categories: ["SQL & Data"],
+      featured: true,
+      tags: ["Python 3.12", "SQL", "DuckDB", "dbt Core", "Docker Compose", "pytest", "GitHub Actions"],
+      badge: "data engineering · M0–M3",
+      proof: "9-source ingestion, audit reconciliation, 11 Silver models, fixture-based CI",
+      featuredMetric: "9 sources · 11 Silver models",
+      github: "https://github.com/CandyCheng-git/end-to-end-sales-analytics-pipeline",
+      demo: null,
+      image: null
+    },
+    {
+      title: "ClinicFlow — Requirements & System Design",
+      description:
+        "Documented beauty-clinic workflows for customer records, appointments, vouchers, session deductions, and correction history. Produced requirements, ERD, API design, acceptance criteria, and a test plan; application implementation has not started.",
+      companyName: null,
+      categories: ["System Design", "SQL & Data"],
+      featured: false,
+      tags: ["Requirements", "Business Rules", "ERD", "API Design", "Acceptance Criteria", "Test Planning"],
+      badge: "documentation & design",
+      proof: "BRD/SRS, workflow decisions, data model, proposed architecture, test cases",
+      featuredMetric: "Design documented · implementation planned",
+      github: "https://github.com/CandyCheng-git/clinic-flow",
       demo: null,
       image: null
     },
     {
       title: "Global360 TODO List",
       description:
-        "Angular + .NET TODO app with tests.",
+        "Built an Angular/.NET TODO app with add/delete flows, validation, loading/error states, in-memory storage, Docker Compose, and frontend/backend tests.",
       companyName: null,
       categories: ["Full-Stack", "Backend & API", "Web"],
       featured: false,
@@ -512,13 +542,13 @@ const selectedWorkSection = {
     {
       title: "C# API Contract Demo",
       description:
-        "Clean ASP.NET API contracts.",
+        "Built a support-ticket API with documented contracts, rule-based and simulated quality validation, structured errors, and a Postman collection.",
       companyName: null,
       categories: ["Backend & API"],
       featured: false,
       tags: ["C#", "ASP.NET Core", "Swagger", "Validation", "Postman"],
       badge: "backend",
-      proof: "API contracts and validation",
+      proof: "request/response contracts, validation, integration guide, Postman assets",
       featuredMetric: "Clean API contracts",
       github: "https://github.com/CandyCheng-git/Csharp-API-Contract-Demo",
       demo: null,
@@ -527,14 +557,14 @@ const selectedWorkSection = {
     {
       title: "SQL Report Optimizer Demo",
       description:
-        "SQL tuning and reporting demo.",
+        "Compared raw-table reporting, index tuning, and summary-table retrieval with incremental refresh, documenting SQL Server timing and logical reads.",
       companyName: null,
       categories: ["SQL & Data"],
       featured: false,
-      tags: ["T-SQL", "Indexing", "Reporting", "Performance", "SQL Server"],
+      tags: ["T-SQL", "SQL Server", "Indexing", "Summary Tables", "Stored Procedures", "Incremental Refresh"],
       badge: "sql performance",
-      proof: "query tuning and reporting",
-      featuredMetric: "Slow reports to fast reports",
+      proof: "baseline measurements, query/index tuning, summary-table design, refresh procedure",
+      featuredMetric: "Reporting design + benchmark evidence",
       github: "https://github.com/CandyCheng-git/MSSQL-Report-Optimizer-Demo",
       demo: null,
       image: null
@@ -542,13 +572,13 @@ const selectedWorkSection = {
     {
       title: "C# Promotion Engine",
       description:
-        "Tested pricing rules engine.",
+        "Built composable pricing rules for member discounts, coupons, shipping thresholds, and conflict handling, with xUnit edge-case tests.",
       companyName: null,
       categories: ["Backend & API"],
       featured: false,
-      tags: ["C#", "OOP", "Business Logic", "Pricing", "Rules Engine"],
+      tags: ["C#", "OOP", "Business Logic", "Pricing", "Rules Engine", "xUnit"],
       badge: "business rules",
-      proof: "pricing rules and clean code",
+      proof: "rule pipeline, validation, coupon conflicts, xUnit edge cases",
       featuredMetric: "Rules made testable",
       github: "https://github.com/CandyCheng-git/Csharp-Promotion-Engine",
       demo: null,
